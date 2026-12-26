@@ -1,4 +1,10 @@
 communal:
+  - show: true
+    title: "📢 Увага!"
+    text: |
+      **Водопостачання у Вільногірську відновлюють.**
+    adminka: "51f72a27-6fe2-49a6-a6e9-d54a29f42665"
+    adminka_until: "26.12.2026"
   - show: false
     title: "📢 ЦЕК інформує:"
     text: |
